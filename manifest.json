@@ -1,0 +1,30 @@
+{
+  "name": "Arjun Info | तपाईंको डिजिटल साथी",
+  "short_name": "Arjun Info",
+  "description": "श्रम स्वीकृति, पासपोर्ट, सीभी, ग्राफिक डिजाइन, सोशल मिडिया बुस्टिङ र कम्प्युटर मर्मत जस्ता डिजिटल सेवाहरू।",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f7fb",
+  "theme_color": "#2563eb",
+  "lang": "ne",
+  "icons": [
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/loading-48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "images/qr.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
