@@ -15,7 +15,7 @@
     };
   </script>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Arjun Info | तपाईंको डिजिटल साथी</title>
   <meta name="description" content="Arjun Info - श्रम स्वीकृति, पासपोर्ट, सीभी, ग्राफिक डिजाइन, सोशल मिडिया बुस्टिङ र कम्प्युटर मर्मत जस्ता डिजिटल सेवाहरू अब घरमै बसी प्राप्त गर्नुहोस्।" />
   <meta name="theme-color" content="#ffffff" />
@@ -124,38 +124,15 @@
       font-family: var(--font-sans);
     }
 
-    html {
-      width: 100%;
-      max-width: 100%;
-      overflow-x: hidden;
-      overflow-x: clip;
-    }
-
     body {
       background-color: var(--bg-primary);
       color: var(--text-main);
       line-height: 1.68;
-      width: 100%;
-      max-width: 100%;
       overflow-x: hidden;
-      overflow-x: clip;
       position: relative;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
       transition: background-color 0.35s ease, color 0.35s ease;
-    }
-
-    main, section, footer {
-      max-width: 100%;
-      overflow-x: clip;
-    }
-
-    .hero-grid > *,
-    .contact-grid > *,
-    .services-grid > *,
-    .reviews-grid > *,
-    .hero-highlights > * {
-      min-width: 0;
     }
 
     ::-webkit-scrollbar { width: 8px; height: 8px; }
@@ -452,13 +429,11 @@
       gap: 12px;
       text-decoration: none;
       color: var(--text-main);
-      min-width: 0;
     }
 
     .brand-icon-box {
       width: 46px;
       height: 46px;
-      min-width: 46px;
       border-radius: 14px;
       background: linear-gradient(145deg, #ffffff, #eff6ff);
       border: 1px solid rgba(37, 99, 235, 0.2);
@@ -484,7 +459,6 @@
     .brand-text {
       display: flex;
       flex-direction: column;
-      min-width: 0;
     }
 
     .brand-name {
@@ -512,7 +486,6 @@
       display: flex;
       align-items: center;
       gap: 10px;
-      flex-shrink: 0;
     }
 
     .nav-links {
@@ -1132,7 +1105,6 @@
     .cat-heading i {
       width: 42px;
       height: 42px;
-      min-width: 42px;
       border-radius: 12px;
       background: var(--accent-blue-soft);
       color: var(--accent-blue);
@@ -1159,8 +1131,6 @@
       border-radius: 22px;
       box-shadow: var(--shadow-md);
       transition: var(--transition);
-      min-width: 0;
-      overflow: hidden;
     }
 
     .service-card:hover {
@@ -1558,12 +1528,6 @@
       color: var(--text-main);
       box-shadow: var(--shadow-sm);
       transition: var(--transition);
-      min-width: 0;
-    }
-
-    .contact-item > div {
-      min-width: 0;
-      flex: 1;
     }
 
     .contact-item:hover {
@@ -1599,8 +1563,6 @@
     .contact-item strong {
       font-size: 0.98rem;
       font-weight: 700;
-      overflow-wrap: anywhere;
-      word-break: break-word;
     }
 
     .map-card {
@@ -1666,7 +1628,6 @@
     .pay-dot {
       width: 30px;
       height: 30px;
-      min-width: 30px;
       border-radius: 8px;
       display: inline-flex;
       align-items: center;
@@ -1709,8 +1670,8 @@
        ========================================================================== */
     .floating-stack {
       position: fixed;
-      right: calc(20px + env(safe-area-inset-right, 0px));
-      bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+      right: 20px;
+      bottom: 22px;
       z-index: 990;
       display: flex;
       flex-direction: column;
@@ -2032,147 +1993,14 @@
     }
 
     @media (max-width: 768px) {
-      .container {
-        padding: 0 14px;
-      }
-
-      .nav-inner {
-        height: 68px;
-        gap: 8px;
-      }
-
-      .brand-logo {
-        gap: 9px;
-      }
-
-      .brand-icon-box {
-        width: 38px;
-        height: 38px;
-        min-width: 38px;
-        padding: 4px;
-        border-radius: 11px;
-      }
-
-      .brand-name {
-        font-size: 1.08rem;
-      }
-
-      .brand-tagline {
-        font-size: 0.68rem;
-        white-space: nowrap;
-      }
-
-      .nav-right-group {
-        gap: 6px;
-        flex-shrink: 0;
-      }
-
-      .nav-icon-btn {
-        width: 38px;
-        height: 38px;
-        font-size: 0.98rem;
-        border-radius: 10px;
-      }
-
       .nav-links { display: none; }
       .mobile-menu-btn { display: inline-flex; }
-
-      .hero-section {
-        padding: 14px 0 28px;
+      .hero-card { padding: 24px 18px; }
+      .services-grid { grid-template-columns: 1fr; }
+      .floating-stack { right: 14px; bottom: 16px; gap: 9px; }
+      .floating-stack .float-btn, .floating-stack .ai-bot-fab {
+        width: 48px; height: 48px; min-width: 48px; min-height: 48px; font-size: 1rem;
       }
-
-      .hero-card {
-        padding: 20px 14px;
-      }
-
-      .hero-left-card {
-        padding: 28px 14px 20px;
-      }
-
-      .hero-title {
-        font-size: clamp(1.65rem, 6.2vw, 2.2rem);
-        line-height: 1.32;
-      }
-
-      .hero-subtitle {
-        font-size: 0.96rem;
-      }
-
-      .hero-cta-group {
-        flex-direction: column;
-      }
-
-      .hero-cta-group > a,
-      .hero-cta-group > button {
-        width: 100%;
-      }
-
-      .services-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .service-card {
-        padding: 18px 14px;
-      }
-
-      .service-action-row {
-        grid-template-columns: 1fr;
-      }
-
-      .service-price-box,
-      .btn-order-wa {
-        width: 100%;
-      }
-
-      .contact-info-card {
-        padding: 22px 16px;
-      }
-
-      .contact-item {
-        padding: 12px;
-        gap: 11px;
-      }
-
-      .contact-item strong {
-        font-size: 0.9rem;
-      }
-
-      .payment-card {
-        padding: 20px 16px;
-      }
-
-      .payment-badges {
-        width: 100%;
-      }
-
-      .pay-badge {
-        width: 100%;
-        justify-content: flex-start;
-        font-size: 0.9rem;
-        padding: 10px 14px;
-      }
-
-      .floating-stack {
-        right: calc(14px + env(safe-area-inset-right, 0px));
-        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
-        gap: 9px;
-      }
-
-      .floating-stack .float-btn,
-      .floating-stack .ai-bot-fab {
-        width: 46px;
-        height: 46px;
-        min-width: 46px;
-        min-height: 46px;
-        font-size: 1rem;
-      }
-    }
-
-    @media (max-width: 380px) {
-      .brand-tagline { display: none; }
-      .nav-icon-btn { width: 35px; height: 35px; }
-      .service-card-topbar { flex-wrap: wrap; }
-      .service-top-actions { margin-left: 0; }
     }
   </style>
 </head>
@@ -3906,7 +3734,7 @@
             if (response.ok) {
               const blob = await response.blob();
               const pngBlob = blob.type === 'images/png' ? blob : new Blob([blob], { type: 'images/png' });
-              return new File([pngBlob], 'QR.png', { type: 'images/png' });
+              return new File([pngBlob], 'QR.png', { type: 'image/png' });
             }
           } catch (_) {}
         }
@@ -4040,6 +3868,7 @@
   <!-- ===================================
        SMART AI CHATBOT ENGINE 
        =================================== -->
+</script>
   <script id="compiled-chatbot-js">
 const CHATBOT_CONFIG = {
   botName: window.SITE_CONFIG?.siteName || "अर्जुन इन्फो",
@@ -4223,6 +4052,62 @@ const CHATBOT_CONFIG = {
     if (has("कागजात", "डकुमेन्ट", "document", "documents", "docs", "requirement", "requirements", "आवश्यकता", "चाहिने", "kagaj", "kagajpatra", "chaincha", "chahincha", "required")) return "documents";
     if (has("शुल्क", "मूल्य", "प्राइज", "price", "pricing", "fee", "fees", "cost", "कति", "kati", "mulya", "dam", "रेट", "दर", "रकम")) return "price";
     return "general";
+  }
+
+  function getExactFactReply(rawQuery) {
+    const q = norm(rawQuery);
+    const words = new Set(tokenize(q, true));
+    const hasWord = (...terms) => terms.some((t) => {
+      const nt = norm(t);
+      return nt.includes(" ") ? (` ${q} `).includes(` ${nt} `) : (words.has(nt) || (nt.length >= 4 && q.includes(nt)));
+    });
+
+    if (hasWord("ओनर", "मालिक", "संस्थापक", "owner", "founder", "proprietor", "malik", "sansthapak")) {
+      return (window.SITE_CONFIG?.ownerName || "अर्जुन उपाध्याय");
+    }
+    if (hasWord("नाम", "वेबसाइटको नाम", "कम्पनीको नाम", "name", "site name", "website name", "company name")) {
+      return `${window.SITE_CONFIG?.siteName || "Arjun Info"} (${window.SITE_CONFIG?.tagline || "तपाईंको डिजिटल साथी"})`;
+    }
+    if (hasWord("समय", "टाइम", "अफिस समय", "खुल्ने समय", "कति बजे", "time", "timing", "office time", "hours", "open", "opening", "samay")) {
+      return "काम गर्ने समय: बिहान 7:00 बजेदेखि राती 9:00 बजेसम्म";
+    }
+    if (hasWord("लोकेसन", "ठेगाना", "स्थान", "ठाउँ", "कहाँ", "location", "address", "place", "where", "thegana", "sthan", "thau")) {
+      return `स्थान: ${window.SITE_CONFIG?.location || "वेबसाइटमा उपलब्ध स्थान"}`;
+    }
+    if (hasWord("कन्ट्याक्ट", "सम्पर्क", "नम्बर", "फोन", "कल", "व्हाट्सअप","व्हाट्स", "contact", "wa", "whatsapp", "phone", "number", "no", "mobile", "call", "samparka")) {
+      return `सम्पर्क: ${window.SITE_CONFIG?.phoneDisplay || "+977 9766278588"}\nWhatsApp: ${window.SITE_CONFIG?.whatsappNumber || "9779766278588"}`;
+    }
+    if (hasWord("इमेल", "ईमेल", "मेल", "email", "mail", "mailbox", "gmail")) {
+      return `इमेल: ${window.SITE_CONFIG?.email || "वेबसाइटमा इमेल उपलब्ध छैन"}`;
+    }
+    if (hasWord("भुक्तानी", "वालेट", "इसेवा", "फोन पे", "खल्ती", "payment", "pay", "esewa", "fonepay", "khalti", "wallet")) {
+      return "यसमा भुक्तानी गर्न सक्नु हुन्छ: eSewa, Fone Pay, डिजिटल वालेट (खल्ती / IME पे), मोबाइल बैंकिङ";
+    }
+    if (hasWord("युजरनेम", "यूसर", "सोशल", "सोशल मीडिया" , "username", "user", "aupadhyay", "social", "social media", "aupadhyayinfo")) {
+      return `सोशल मिडिया: ${window.SITE_CONFIG?.username || "@aupadhyayinfo"}`;
+    }
+    if (hasWord("अर्डर", "बुक", "booking", "order", "सेवा लिन", "कसरी अर्डर")) {
+      return "सेवा छान्नुहोस् र ‘अर्डर गर्नुहोस्’ थिच्नुहोस्। WhatsApp खुल्छ, त्यहाँ आफ्नो विवरण पठाएर अर्डर पुष्टि गर्नुहोस्।";
+    }
+    if (hasWord("डेलिभरी", "कसरी पाउने", "delivery", "प्राप्त", "कागजात पठाउने")) {
+      return "सेवाअनुसार तयार भएको कागजात वा डिजाइन WhatsApp वा इमेलमार्फत पठाइन्छ। आवश्यक विवरण अर्डर गर्दा पुष्टि गर्नुहोस्।";
+    }
+    if (hasWord("भुक्तानी", "वालेट", "इसेवा", "फोन पे", "खल्ती", "payment", "pay", "esewa", "fonepay", "khalti", "wallet")) {
+      return "भुक्तानीका लागि eSewa, Fone Pay, डिजिटल वालेट वा मोबाइल बैंकिङ उपलब्ध छन्। अर्डर गर्दा भुक्तानी विवरण पुष्टि गर्नुहोस्।";
+    }
+    if (hasWord("छुट", "डिस्काउन्ट", "discount", "offer", "अफर")) {
+      const offer = Array.from(document.querySelectorAll(".offer-tag")).map(x => x.textContent.trim()).filter(Boolean);
+      return offer.length ? `हाल देखिएका अफर: ${offer.slice(0,4).join(" | ")}` : "हालको छुट/अफर वेबसाइटमा देखाइएको विवरणअनुसार लागू हुन्छ।";
+    }
+    if (["नमस्ते", "नमस्कार", "हेलो", "हाय", "hi", "hello", "hey", "namaste", "namaskar"].some((g) => words.has(g))) {
+      return "नमस्ते! के जान्न चाहनुहुन्छ?";
+    }
+    if (hasWord("के छ", "के", "अरामै", "अनि अरु", "अनि",
+    		"ke chha", "ke hudain chh", "ke chh", "aru", "aru kehi", "aramai", "thikthak", "thik", "sabai thik",
+   		"how", "how are", "how are you", "are you fine", "what about you", "about you", "about")) {
+      return "म ठीक छु । के सोध्न चाहनुहुन्छ ?";
+    }
+    return null;
   }
 
   function extractServiceCards() {
@@ -4438,6 +4323,11 @@ const CHATBOT_CONFIG = {
     return null;
   }
 
+  function getFullCatalogueReply() {
+    const cards = extractServiceCards();
+    return cards.map((c, i) => `${i + 1}. ${c.title} - ${c.price}`).join("\n");
+  }
+
   /* =====================================================================
      SMART LAYER — स्मार्ट उत्तर प्रणाली (वेबसाइटको वास्तविक सामग्रीबाट उत्तर)
      ===================================================================== */
@@ -4448,6 +4338,7 @@ const CHATBOT_CONFIG = {
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return Array.from((root || document).querySelectorAll(sel)); }
   function cleanText(el) { return (el && el.textContent ? el.textContent : "").replace(/\s+/g, " ").trim(); }
+  function pick(arr, seed) { return arr[Math.abs(seed || 0) % arr.length]; }
 
   function waLink(msg) {
     return `https://wa.me/${CFG.whatsappNumber}` + (msg ? `?text=${encodeURIComponent(msg)}` : "");
@@ -4614,6 +4505,8 @@ const CHATBOT_CONFIG = {
   }
 
   const WORDS = {
+    abuseExtra: ["machikne", "machikney", "maachikne", "magi", "magne", "lauda", "chikne", "chutiya", "chod", "gaand", "gand", "bhosdi", "bhenchod", "madarchod", "mc", "randi",
+      "चुतिया", "भोसडी", "गाँड", "लौडा", "मगन्ते", "रन्डी", "माचिक्ने", "मादरचोद", "भेनचोद"],
     greeting: ["नमस्ते", "नमस्कार", "हेलो", "हाय", "हजुर", "hi", "hello", "hey", "namaste", "namaskar", "good morning", "good evening", "शुभ प्रभात", "शुभ दिन", "शुभ सन्ध्या"],
     thanks: ["धन्यवाद", "धन्यबाद", "thanks", "thank you", "thankyou", "dhanyabad", "dhanyabaad", "ठिक छ", "ठीक छ", "thik cha", "ok", "okay", "बुझें", "बुझे"],
     compliment: ["राम्रो", "धेरै राम्रो", "great", "nice", "वाह", "शाबास", "मन पर्यो", "excellent", "awesome", "superb", "बढिया", "ज्यादै राम्रो"],
@@ -5063,6 +4956,11 @@ const CHATBOT_CONFIG = {
     return null;
   }
 
+  /* =====================================================================
+     EXTENSION LAYER — समय/नेपाली मिति, लोगो, प्रोफाइल, माया-प्रशंसा, खोजक,
+     रोचक टिप, FAQ, कडा गाली-फिल्टर
+     ===================================================================== */
+
   /* ---------- नेपाली (वि.सं.) मिति ---------- */
   const BS_TABLE = {
     2078: [31, 31, 31, 32, 31, 31, 30, 29, 30, 29, 30, 30], 2079: [31, 31, 32, 31, 31, 31, 30, 29, 30, 29, 30, 30],
@@ -5075,7 +4973,7 @@ const CHATBOT_CONFIG = {
     2092: [30, 31, 32, 32, 31, 30, 30, 30, 29, 30, 30, 30], 2093: [30, 32, 31, 32, 31, 30, 30, 30, 29, 30, 30, 30],
     2094: [31, 31, 32, 31, 31, 30, 30, 30, 29, 30, 30, 30], 2095: [31, 31, 32, 31, 31, 31, 30, 29, 30, 30, 30, 30]
   };
-  const BS_ANCHOR_UTC = Date.UTC(2021, 3, 14);
+  const BS_ANCHOR_UTC = Date.UTC(2021, 3, 14); // वि.सं. 2078-01-01
   const BS_MONTHS = ["बैशाख", "जेठ", "असार", "श्रावण", "भदौ", "असोज", "कार्तिक", "मंसिर", "पौष", "माघ", "फागुन", "चैत"];
   const WEEKDAYS_NP = ["आइतबार", "सोमबार", "मंगलबार", "बुधबार", "बिहीबार", "शुक्रबार", "शनिबार"];
   const AD_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -5124,19 +5022,23 @@ const CHATBOT_CONFIG = {
 
   /* ---------- कडा गाली / अपमानजनक भाषा फिल्टर ---------- */
   const ABUSE = {
+    // देवनागरी (टोकन पूरा मिल्नुपर्ने)
     dev: ["मुर्ख", "मूर्ख", "बेवकुफ", "बेवकूफ", "गधा", "गधी", "कुकुर", "कुक्कुर", "सुँगुर", "सुगुर", "पाजी", "नालायक", "लाटो", "लाटा", "बौलाहा", "पागल", "फटाहा",
       "चोर", "डाका", "बदमास", "बदमाश", "हरामी", "हराम", "हरामखोर", "कमिना", "कमीना", "लुच्चा", "लफङ्गा", "लोफर", "भोस्रो", "भोसडी", "भोसडीको", "भोसडीके", "चुतिया", "चुत", "चूत",
       "गाँड", "गाँडु", "गान्डु", "लौडा", "लौडे", "लण्ड", "लन्ड", "मुजी", "मुजीको", "मुत", "राँडी", "रन्डी", "रण्डी", "रंडी", "रान्डी", "माचिक्ने", "माचिक्नी", "मादरचोद", "मादरचोद",
       "बहिनचोद", "बहनचोद", "भेनचोद", "बेहेनचोद", "साला", "खच्चड", "हिजडा", "छक्का", "मगन्ते", "मगन्ती", "पुती", "पुटी", "लाडो", "कुत्ता", "कुत्ती", "कुतिया", "भुसुना",
       "जाँड", "खाते", "खाटे", "थोत्रो", "सुअर", "बकचोद", "रन्डिको", "रण्डीको", "तेरी आमा", "तेरो आमा", "तिम्री आमा", "तेरो बुवा", "तेरो बाउ", "मार्छु", "मारिदिन्छु", "मार्नेछु", "काट्छु"],
+    // रोमन नेपाली / हिन्दी
     rom: ["mugi", "muji", "mujhi", "machikne", "machikni", "machikney", "machhikne", "maachikney", "madarchod", "madarchot", "madharchod", "mc", "bc", "bhosdi", "bhosdike", "bhosda", "bhosro", "bhosri",
       "chutiya", "chutia", "chuteya", "chutiye", "chut", "chhut", "gand", "gandu", "gaandu", "gaand", "gandi", "lauda", "lauro", "lado", "lada", "lund", "laudi", "randi", "rando", "randa", "raand",
       "sala", "saala", "harami", "haramkhor", "haramjada", "haramzada", "kukur", "kukkur", "kutta", "kutti", "kuttar", "suar", "sungur", "pagal", "pagli", "bewakoof", "bewakuf",
       "paji", "nalayak", "latto", "lato", "lafanga", "loafer", "badmash", "badmass", "chor", "jaad", "khate", "khatey", "hijda", "hijra", "chakka", "magne", "mangte", "mangnte", "puti", "bahinchod",
       "bhenchod", "behenchod", "bhenchodd", "bakchod", "bakchodi", "thotro", "bhusuna", "marchu", "marchhu", "kaatchu", "tero aama", "teri aama", "tero ama", "teri maa", "tero baau"],
+    // अंग्रेजी
     en: ["fuck", "fucker", "fucking", "fucked", "fck", "fuk", "fuc", "shit", "bullshit", "bitch", "bastard", "asshole", "arsehole", "dick", "dickhead", "cock", "cunt", "pussy", "whore", "slut", "hoe",
       "idiot", "stupid", "moron", "imbecile", "retard", "retarded", "dumbass", "jackass", "scumbag", "loser", "crap", "stfu", "gtfo", "wtf", "screw you", "go to hell", "piss off", "shut up", "kill you", "i will kill",
       "motherfucker", "son of a bitch", "dumb", "pathetic", "scammer", "cheater", "liar", "thief", "fraudster"],
+    // जुनसुकै रूपमा (substring) पक्रिने गम्भीर शब्द
     severe: ["fuck", "bitch", "asshole", "motherfucker", "madarchod", "madharchod", "bhenchod", "behenchod", "bahinchod", "machikne", "maachikne", "chutiya", "bhosdi", "bhosdike", "haramkhor", "bakchod", "मादरचोद", "बहनचोद", "भेनचोद", "भोसडी", "चुतिया", "माचिक्ने", "बकचोद"]
   };
 
@@ -5148,7 +5050,7 @@ const CHATBOT_CONFIG = {
   const ABUSE_TOKENS = new Set([].concat(ABUSE.dev, ABUSE.rom, ABUSE.en).map((w) => norm(w)).filter((w) => w && !w.includes(" ")));
   const ABUSE_PHRASES = [].concat(ABUSE.dev, ABUSE.rom, ABUSE.en).map((w) => norm(w)).filter((w) => w && w.includes(" "));
   const ABUSE_COLLAPSED = new Set(Array.from(ABUSE_TOKENS).filter((w) => /^[a-z]+$/.test(w) && w.length >= 4).map(collapseRepeats));
-  const SAFE_LATIN = new Set(["chor", "chut"]);
+  const SAFE_LATIN = new Set(["chor", "chut"]); // छोटो शब्दलाई पूरा टोकन मात्र मान्ने
 
   function isAbusive(T) {
     const lowered = T.raw.toLowerCase();
@@ -5166,6 +5068,7 @@ const CHATBOT_CONFIG = {
     });
   }
 
+  /* ---------- खोजक (आवश्यकता → सेवा) ---------- */
   const NEEDS = [
     { id: "abroad", label: "🌍 विदेश जान / वैदेशिक रोजगार", cue: "म विदेश जान चाहन्छु", intro: "विदेश जाने तयारी वा विदेशमै काम गरिरहनुभएको छ भने यी सेवा काम लाग्न सक्छन्:",
       re: /(विदेश|वैदेशिक|बैदेशिक|gulf|गल्फ|foreign).{0,20}(जान|जाँद|जाने|रोजगार|employment|job|काम)/, picks: ["पुनः श्रम", "ई-पासपोर्ट", "सामाजिक सुरक्षा", "यूरोपास"] },
@@ -5190,6 +5093,7 @@ const CHATBOT_CONFIG = {
     return out;
   }
 
+  /* ---------- सम्बन्धित सेवा (सँगै काम लाग्ने) ---------- */
   const RELATED = [
     { match: "श्रम स्वीकृति", rel: ["ई-पासपोर्ट", "सामाजिक सुरक्षा", "यूरोपास"] },
     { match: "पासपोर्ट", rel: ["राष्ट्रिय परिचयपत्र", "फोटो डिजाइन", "पुनः श्रम"] },
@@ -5214,6 +5118,7 @@ const CHATBOT_CONFIG = {
       .map((s) => ({ label: "➕ " + s.title, q: s.title }));
   }
 
+  /* ---------- रोचक टिप / तथ्य ---------- */
   function tipList() {
     const social = socialLinks().length;
     const cats = servicesByCategory();
@@ -5232,6 +5137,7 @@ const CHATBOT_CONFIG = {
     ];
   }
 
+  /* ---------- FAQ (वेबसाइटमा नभएका कुरा अनुमान नगरी, WhatsApp तिर पठाउने) ---------- */
   const FAQ_CHIPS = [{ label: "🛒 अर्डर कसरी?", q: "अर्डर कसरी गर्ने" }, { label: "🧾 सबै सेवा र शुल्क", q: "सबै सेवा को लिस्ट" }];
   function faqList() {
     return [
@@ -5258,11 +5164,14 @@ const CHATBOT_CONFIG = {
     ];
   }
 
+  /* ---------- प्राथमिकता हन्डलरहरू ---------- */
   function addPriorityHandlers(add, mem) {
+    /* नेपाली समय / मिति / बार */
     add("datetime", (T) => T.has("कति बज्यो", "कति बजेको", "कति बजे भयो", "समय कति", "टाइम कति", "अहिलेको समय", "अहिले को समय", "समय के भयो", "current time", "time now", "what time", "गते", "मिति", "तिथि", "date", "आज कुन बार", "आज के बार", "कुन बार", "aaja ko miti", "aja ko date", "nepali date", "nepal time", "नेपालको समय", "नेपाली मिति", "आजको मिति")
       && !T.has("लाग्छ", "लाग्ने", "लाग्दछ", "काम गर्ने", "खुल्ने", "बन्द", "open", "closing", "hours"),
       () => R(nepalDateTimeReply(), { chips: [{ label: "🕖 काम गर्ने समय", q: "तपाईंहरू कति बजे खुल्नुहुन्छ" }, { label: "🧾 सबै सेवा", q: "सबै सेवा को लिस्ट" }] }));
 
+    /* लोगो */
     add("logo", (T) => {
       if (!T.has("लोगो", "logo")) return false;
       if (T.has("डिजाइन", "design", "बनाउ", "बनाइ", "शुल्क", "रेट", "कति", "price", "प्याकेज", "package", "ब्रान्डिङ")) return false;
@@ -5278,6 +5187,7 @@ const CHATBOT_CONFIG = {
       });
     });
 
+    /* प्रोफाइल / अर्जुनको फोटो */
     add("profile", (T) => {
       if (T.has("डिजाइन", "design", "एडिटिङ", "रिटचिङ", "शुल्क", "रेट", "कति", "price", "बनाउ", "सफा", "साइज", "थम्बनेल") || T.has(...SERVICE_ONLY_WORDS)) return false;
       if (PLATFORMS.some((p) => T.has(...p.words))) return false;
@@ -5296,6 +5206,7 @@ const CHATBOT_CONFIG = {
       });
     });
 
+    /* माया / प्रशंसा */
     add("love", (T) => T.has("i love you", "love you", "लभ यू", "लभ यु", "आई लभ यू", "आइ लभ यू", "i love your", "love your page", "love your website", "love this", "love it", "loved it", "माया गर्छु", "मायालु", "ilu", "luv u", "i like you", "तपाईं मन पर्‍यो", "तिमी मन पर्यो", "best website", "राम्रो वेबसाइट", "great website", "amazing", "fantastic", "लभ", "माया", "मन पर्यो", "मन पऱ्यो", "मनपर्यो", "favourite", "favorite", "सुपर", "awesome", "excellent", "superb")
       && !T.has("सेवा", "कति", "शुल्क", "डिजाइन", "बनाउ", "कसरी", "कहाँ")
       && T.tokens.length <= 8,
@@ -5311,6 +5222,7 @@ const CHATBOT_CONFIG = {
         });
       });
 
+    /* आवश्यकता अनुसार सेवा सिफारिस */
     add("need", (T) => NEEDS.some((n) => n.re.test(T.q)), (T) => {
       const need = NEEDS.find((n) => n.re.test(T.q));
       const picks = resolveTitles(need.picks);
@@ -5327,6 +5239,7 @@ const CHATBOT_CONFIG = {
         chips: NEEDS.map((n) => ({ label: n.label, q: n.cue }))
       }));
 
+    /* रोचक टिप / तथ्य */
     add("tips", (T) => T.has("टिप", "tip", "tips", "रोचक", "fun fact", "surprise", "अचम्म", "नयाँ कुरा", "केही नयाँ", "मनोरञ्जन", "बोर", "boring", "joke", "जोक", "हँसाउ", "अर्को टिप", "रमाइलो", "interesting"),
       (T) => {
         const tips = tipList();
@@ -5335,6 +5248,7 @@ const CHATBOT_CONFIG = {
         return R(intro + tips[mem.tip], { chips: [{ label: "💡 अर्को टिप", q: "अर्को टिप" }, { label: "🧭 कुन सेवा चाहिन्छ?", q: "कुन सेवा लिउँ" }, { label: "🧾 सबै सेवा", q: "सबै सेवा को लिस्ट" }] });
       });
 
+    /* FAQ */
     add("faq", (T) => faqList().some((f) => f.test(T)), (T) => {
       const f = faqList().find((x) => x.test(T));
       const text = typeof f.text === "function" ? f.text() : f.text;
@@ -5342,6 +5256,7 @@ const CHATBOT_CONFIG = {
     });
   }
 
+  /* WhatsApp: लिङ्क मात्र */
   function addPreContactHandlers(add) {
     add("whatsappLink", (T) => T.has("whatsapp", "व्हाट्सअप", "व्हाट्सएप", "ह्वाट्सअप", "ह्वाट्सएप", "वट्सएप", "वाट्सएप", "वाट्सअप", "whatsap", "whats app", "wa.me") && !T.has("अर्डर", "भुक्तानी", "payment"),
       () => R(`https://wa.me/${CFG.whatsappNumber}`));
@@ -5798,9 +5713,11 @@ const CHATBOT_CONFIG = {
       const query = String(rawQuery || "").trim();
       if (!query) return R("कृपया प्रश्न लेख्नुहोस् ।");
 
+      // 1) स्मार्ट विषय-आधारित उत्तर (गाली, सम्पर्क, भुक्तानी, रिभ्यु, ग्यालरी, सोशल मिडिया आदि)
       const smart = smartReply(query, { memory: chatMemory });
       if (smart) return smart;
 
+      // 2) सेवा खोजी (पहिलेकै इन्जिन) — अब बटन र सुझावसहित
       const sq = stemNepali(query);
       const intent = detectIntent(sq);
       const queryGroups = getQueryGroups(sq);
@@ -5838,6 +5755,7 @@ const CHATBOT_CONFIG = {
         return serviceReplyPayload(serviceMatches[0].item, intent, chatMemory);
       }
 
+      // 3) वेबसाइटको पूरा पाठमा खोजी
       const siteHit = searchFullWebsiteText(sq);
       if (siteHit) return R(siteHit, { chips: CHIPS.main });
 
